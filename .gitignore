@@ -1,0 +1,16 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Scripts de generación locales
+generate-favicons.ps1
+
+# PDFs grandes (manual de identidad)
+*.pdf
+
+# Imágenes fuente no necesarias para la web
+ilovepdf_pages-to-jpg/
