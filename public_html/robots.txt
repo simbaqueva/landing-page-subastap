@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Bloquear acceso a archivos de sistema
+Disallow: /.htaccess
+Disallow: /favicon.ico
+
+Sitemap: https://subastap.com/sitemap.xml

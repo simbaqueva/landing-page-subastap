@@ -1,16 +1,41 @@
-# Archivos del sistema
+# ══════════════════════════════════════════
+#  SubasTap — .gitignore
+# ══════════════════════════════════════════
+
+# ── Sistema Operativo ──
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+desktop.ini
 
-# Archivos temporales
-*.tmp
-*.log
-
-# Scripts de generación locales
+# ── Scripts de desarrollo local ──
 generate-favicons.ps1
 
-# PDFs grandes (manual de identidad)
+# ── Documentos fuente (no van al repo) ──
 *.pdf
-
-# Imágenes fuente no necesarias para la web
 ilovepdf_pages-to-jpg/
+
+# ── Carpetas de assets originales (solo va public_html/) ──
+img_de_subastap/
+logo_principal/
+logos_positivos_y_negativos/
+favicon/
+
+# ── Archivos de entorno ──
+.env
+.env.local
+.env.production
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Temporales ──
+*.tmp
+*.bak
+*.swp
+*~
